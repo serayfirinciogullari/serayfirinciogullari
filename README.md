@@ -34,10 +34,10 @@ A mobile app that detects fake QR stickers placed over real ones (quishing) with
 
 ## Tech I use
 
-**Frontend:** TypeScript · React · React Native / Expo · Vite · Tailwind
-**Backend:** Node.js · Express · React Router (Remix) · PostgreSQL · MongoDB · Firebase
-**AI / ML:** LLM agents (OpenAI Agents SDK, Claude, Groq, Gemini) · Python · scikit-learn · PyTorch / YOLO · Streamlit
-**Shipping:** Vercel · Render · GitHub Pages · App Store / Expo EAS
+- **Frontend:** TypeScript · React · React Native / Expo · Vite · Tailwind
+- **Backend:** Node.js · Express · React Router (Remix) · PostgreSQL · MongoDB · Firebase
+- **AI / ML:** LLM agents (OpenAI Agents SDK, Claude, Groq, Gemini) · Python · scikit-learn · PyTorch / YOLO · Streamlit
+- **Shipping:** Vercel · Render · GitHub Pages · App Store / Expo EAS
 
 ---
 
