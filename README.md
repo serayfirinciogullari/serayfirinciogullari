@@ -8,6 +8,14 @@ I like the part where software meets a real customer problem: understanding how 
 
 ---
 
+## 🆕 New: session-summary
+
+Ask Claude Code **"where did I leave off?"** and get a recap of every session you've had in a folder: what's done, where you stopped, what's still open. An open-source Claude Code plugin, installed with two commands.
+
+🧭 [**session-summary**](https://github.com/serayfirinciogullari/session-summary) · `Claude Code plugin` `Python`
+
+---
+
 ## Featured work
 
 ### 🛍️ [ShopDesk](https://github.com/serayfirinciogullari/shopdesk): an AI support agent that can't be talked into a wrong refund
