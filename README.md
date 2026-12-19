@@ -8,11 +8,17 @@ I like the part where software meets a real customer problem: understanding how 
 
 ---
 
-## 🆕 New: session-summary
+## 🛠️ Open-source tools
 
-Ask Claude Code **"where did I leave off?"** and get a recap of every session you've had in a folder: what's done, where you stopped, what's still open. An open-source Claude Code plugin, installed with two commands.
+Small Claude Code plugins I built for my own work and published. Each installs with two commands.
 
-🧭 [**session-summary**](https://github.com/serayfirinciogullari/session-summary) · `Claude Code plugin` `Python`
+### 🧭 [session-summary](https://github.com/serayfirinciogullari/session-summary)
+Ask Claude Code **"where did I leave off?"** and get a recap of every session you've had in a folder: what's done, where you stopped, what's still open.
+`Claude Code plugin` `Python`
+
+### 🆕 ⚖️ [kvkk-app-legal](https://github.com/serayfirinciogullari/kvkk-app-legal)
+Shipping an app? It scans your code for the services and permissions you use, then drafts a KVKK/GDPR-oriented privacy policy and terms of use (TR + EN), a GitHub Pages site, and your App Store / Google Play privacy answers. Born from shipping EvenUp. *Drafts, not legal advice.*
+`Claude Code plugin` `Python` `KVKK` `GDPR`
 
 ---
 
