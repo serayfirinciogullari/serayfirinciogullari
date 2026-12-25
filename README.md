@@ -21,7 +21,7 @@ Shipping an app? It scans your code for the services and permissions you use, th
 `Claude Code plugin` `Python` `KVKK` `GDPR`
 
 ### 🆕 📄 [honest-cv](https://github.com/serayfirinciogullari/honest-cv)
-Tailors your CV to a job posting without letting the AI make things up. It shows you the gaps first, asks instead of guessing, then a script flags every number, skill, name and link in the new CV that isn't in your own files. It also suggests projects to build that would close those gaps.
+Tailors your CV to a job posting without letting the AI make things up. It shows you the gaps first, asks instead of guessing, then a script flags every number, skill, name and link in the new CV that isn't in your own files. You get an ATS-friendly Word or PDF, plus ideas for projects that would close those gaps.
 `Claude Code plugin` `Python`
 
 ---
