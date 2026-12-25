@@ -16,9 +16,13 @@ Small Claude Code plugins I built for my own work and published. Each installs w
 Ask Claude Code **"where did I leave off?"** and get a recap of every session you've had in a folder: what's done, where you stopped, what's still open.
 `Claude Code plugin` `Python`
 
-### 🆕 ⚖️ [kvkk-app-legal](https://github.com/serayfirinciogullari/kvkk-app-legal)
+### ⚖️ [kvkk-app-legal](https://github.com/serayfirinciogullari/kvkk-app-legal)
 Shipping an app? It scans your code for the services and permissions you use, then drafts a KVKK/GDPR-oriented privacy policy and terms of use (TR + EN), a GitHub Pages site, and your App Store / Google Play privacy answers. Born from shipping EvenUp. *Drafts, not legal advice.*
 `Claude Code plugin` `Python` `KVKK` `GDPR`
+
+### 🆕 📄 [honest-cv](https://github.com/serayfirinciogullari/honest-cv)
+Tailors your CV to a job posting without letting the AI make things up. It shows you the gaps first, asks instead of guessing, then a script flags every number, skill, name and link in the new CV that isn't in your own files. It also suggests projects to build that would close those gaps.
+`Claude Code plugin` `Python`
 
 ---
 
